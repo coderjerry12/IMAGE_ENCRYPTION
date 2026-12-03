@@ -228,21 +228,29 @@ The resulting image is compared with the correctly decrypted image.
 
 ## 🎯 6. Reconstruction Accuracy
 
+## 🎯 6. Reconstruction Accuracy
+
 Two metrics are used:
 
-**Mean Squared Error (MSE)**
+### Mean Squared Error (MSE)
 
-\[
-MSE=\frac{1}{N}\sum_{i=1}^{N}(I_i-\hat I_i)^2
-\]
+$$
+MSE = \frac{1}{N} \sum_{i=1}^{N} (I_i - \hat{I}_i)^2
+$$
 
-**Peak Signal-to-Noise Ratio (PSNR)**
+### Peak Signal-to-Noise Ratio (PSNR)
 
-\[
-PSNR=10\log_{10}\left(\frac{255^2}{MSE}\right)
-\]
+$$
+PSNR = 10 \log_{10} \left( \frac{255^2}{MSE} \right)
+$$
 
-Zero MSE indicates exact reconstruction.
+**Where:**
+- $N$ = Total number of pixels.
+- $I_i$ = Original pixel intensity.
+- $\hat{I}_i$ = Reconstructed pixel intensity.
+- 255 = Maximum pixel intensity for an 8-bit image.
+
+**Note:** Zero MSE indicates exact reconstruction.
 
 ## ⚡ 7. Computational Performance
 
